@@ -16,9 +16,10 @@ forma idéntica y accesible:
 - Filtro rápido (Ctrl+F), copiar fila (Ctrl+C), copiar enlace (Ctrl+Mayús+C),
   abrir en el navegador (Ctrl+B), detalles (Ctrl+I), actualizar (F5).
 - Columnas visibles y su orden, configurables por vista en Preferencias.
-- Actualización silenciosa (``actualizar_en_silencio``): recarga la primera página sin
-  anunciar nada, sin repintar si no cambió y sin perder el elemento enfocado. La usa la
-  ventana principal para que las secciones se pongan al día solas (incidencia #14).
+- Actualización silenciosa (``actualizar_en_silencio``): vuelve a pedir las páginas ya
+  cargadas sin anunciar nada, sin repintar si no cambió y sin perder el elemento enfocado.
+  La usa la ventana principal para que las secciones se pongan al día solas (incidencias
+  #14 y #16).
 """
 
 from __future__ import annotations
@@ -145,6 +146,11 @@ class DefinicionVista:
 
 _RE_NUMEROS = re.compile(r"(\d+)")
 
+#: Páginas que, como mucho, vuelve a pedir la actualización automática (incidencia #16). Las que
+#: no cambian llegan como 304 y no gastan límite, pero cada una es una petición más por vuelta:
+#: con 100 por página son mil elementos, y de ahí en adelante se queda lo que ya había.
+MAXIMO_PAGINAS_EN_SILENCIO = 10
+
 
 def clave_natural(texto: str) -> tuple:
 	"""Clave de orden «natural»: sin distinguir mayúsculas y con los números por su valor
@@ -211,6 +217,9 @@ class PanelLista(wx.Panel):
 		self._version_carga = 0
 		#: Cuándo llegaron los datos por última vez (``time.monotonic``); 0 si nunca.
 		self.ultima_carga = 0.0
+		# Cuántos elementos había al terminar cada página cargada: la recarga en silencio rehace
+		# las primeras y deja tal cual lo que venga detrás del tope (MAXIMO_PAGINAS_EN_SILENCIO).
+		self._fin_paginas: list[int] = []
 		# (columna, descendente) o None (el orden en que llegan de GitHub). Se recuerda por vista.
 		self.orden: tuple[str, bool] | None = self._orden_guardado()
 
@@ -448,11 +457,15 @@ class PanelLista(wx.Panel):
 		"""
 		if self.cargando and not reiniciar:
 			return
+		# En silencio se vuelven a pedir las páginas que la persona ya tenía (incidencia #16), y
+		# ``pagina`` no se toca hasta que lleguen: si la recarga falla, Control+M sigue por donde iba.
+		paginas = min(max(1, self.pagina), MAXIMO_PAGINAS_EN_SILENCIO) if silenciosa else 1
 		if reiniciar:
-			self.pagina = 0
+			if not silenciosa:
+				self.pagina = 0
 			self._version_carga += 1
 		version = self._version_carga
-		siguiente = self.pagina + 1
+		siguiente = 1 if silenciosa else self.pagina + 1
 		if self.definicion.requiere_sesion and getattr(self.ctx, "cuenta", True) is None:
 			# Sin sesión no se pide nada a GitHub: se explica qué hacer.
 			self.elementos, self.visibles, self.cargado, self.hay_mas = [], [], True, False
@@ -465,20 +478,24 @@ class PanelLista(wx.Panel):
 		columnas_visibles = {c.id for c in self.columnas}
 
 		def trabajo(tarea):
-			resultado = self.definicion.cargar(api, siguiente, self)
+			if paginas > 1:
+				resultado, fines = self._pedir_paginas(api, paginas)
+			else:
+				resultado, fines = self.definicion.cargar(api, siguiente, self), None
 			if self.definicion.completar is not None:
 				elementos = getattr(resultado, "elementos", resultado)
 				try:
 					self.definicion.completar(api, list(elementos or []), columnas_visibles)
 				except Exception:  # noqa: BLE001 - sin los datos extra, la lista se ve igual (columnas vacías)
 					log.warning("No se pudieron completar los elementos de %s", self.definicion.id, exc_info=True)
-			return resultado
+			return resultado, fines
 
-		def al_terminar(resultado):
+		def al_terminar(respuesta):
 			if not self or version != self._version_carga:
 				return  # una recarga posterior ya sustituyó a esta
+			resultado, fines = respuesta
 			if silenciosa:
-				self._recibir_en_silencio(resultado)
+				self._recibir_en_silencio(resultado, fines)
 			else:
 				self._recibir(resultado, siguiente, reiniciar, anunciar)
 
@@ -518,11 +535,13 @@ class PanelLista(wx.Panel):
 		self.ultima_carga = time.monotonic()
 		if reiniciar:
 			self.elementos = nuevos
+			self._fin_paginas = [len(nuevos)]
 			self._aplicar_filtro()
 			self.lista.reemplazar_filas([self.fila_de(e) for e in self.visibles], conservar_foco=True)
 			self.lista.reiniciar_columna()
 		else:
 			self.elementos.extend(nuevos)
+			self._fin_paginas.append(len(self.elementos))
 			anteriores = len(self.visibles)
 			enfocado = self.elemento
 			self._aplicar_filtro()
@@ -568,31 +587,67 @@ class PanelLista(wx.Panel):
 		return tuple(self.fila_de(elemento))
 
 	def actualizar_en_silencio(self) -> bool:
-		"""Vuelve a pedir la primera página sin molestar. Devuelve si se ha pedido.
+		"""Vuelve a pedir lo cargado sin molestar. Devuelve si se ha pedido.
 
-		No se hace si está cargando, si aún no se cargó nunca (eso lo hace mostrar la sección)
-		o si la persona ya ha ido cargando más páginas: recargar solo la primera le quitaría lo
-		que estaba leyendo. En ese caso, F5.
+		Se piden otra vez todas las páginas que la persona ya tenía (hasta
+		``MAXIMO_PAGINAS_EN_SILENCIO``; lo de detrás se queda como estaba), así no pierde lo que
+		estaba leyendo. Antes solo se recargaba la primera y, con más de una página cargada, no se
+		hacía nada: las listas largas, como las estrellas o los vigilados, no se ponían nunca al día
+		(incidencia #16). No se hace si está cargando o si aún no se cargó nunca (eso lo hace
+		mostrar la sección).
 		"""
-		if self.cargando or not self.cargado or self.pagina > 1:
+		if self.cargando or not self.cargado:
 			return False
 		if self.definicion.requiere_sesion and getattr(self.ctx, "cuenta", True) is None:
 			return False
 		self.cargar(reiniciar=True, anunciar=False, silenciosa=True)
 		return True
 
-	def _recibir_en_silencio(self, resultado: Any) -> None:
+	def _pedir_paginas(self, api: Any, paginas: int) -> tuple[Any, list[int]]:
+		"""Pide seguidas las páginas 1 a ``paginas`` (en el hilo de trabajo) y las junta.
+
+		Devuelve la página combinada y cuántos elementos había al terminar cada una. Se para
+		antes si GitHub dice que ya no hay más (alguien quitó elementos).
+		"""
+		from app.services.github.cliente import Pagina
+
+		elementos: list = []
+		fines: list[int] = []
+		ultima: Any = None
+		for numero in range(1, paginas + 1):
+			ultima = self.definicion.cargar(api, numero, self)
+			if not isinstance(ultima, Pagina):
+				return ultima, [len(ultima or [])]  # no es por páginas: lo que da es todo
+			elementos.extend(ultima.elementos)
+			fines.append(len(elementos))
+			if not ultima.hay_mas:
+				break
+		return Pagina(elementos, siguiente=ultima.siguiente, ultima=ultima.ultima, total=ultima.total,
+			numero=ultima.numero, incompleto=ultima.incompleto), fines
+
+	def _recibir_en_silencio(self, resultado: Any, fines: list[int] | None = None) -> None:
 		from app.services.github.cliente import Pagina
 
 		if isinstance(resultado, Pagina):
 			nuevos = list(resultado.elementos)
-			self.hay_mas = self.definicion.paginada and resultado.hay_mas
+			hay_mas = self.definicion.paginada and resultado.hay_mas
 			if resultado.total is not None:
 				self.total = resultado.total
 		else:
 			nuevos = list(resultado or [])
-			self.hay_mas = False
-		self.pagina = 1
+			hay_mas = False
+		fines = list(fines or [len(nuevos)])
+		# Si había más páginas que las que se vuelven a pedir, lo de detrás se conserva tal cual
+		# (sin repetir lo que ahora haya subido a las primeras) y se sigue en la misma página.
+		if hay_mas and len(self._fin_paginas) > len(fines):
+			vistos = {self.identidad(e) for e in nuevos}
+			for inicio, fin in zip(self._fin_paginas[len(fines) - 1:], self._fin_paginas[len(fines):], strict=False):
+				nuevos.extend(e for e in self.elementos[inicio:fin] if self.identidad(e) not in vistos)
+				fines.append(len(nuevos))
+			hay_mas = self.hay_mas
+		self.hay_mas = hay_mas
+		self.pagina = len(fines)
+		self._fin_paginas = fines
 		self.cargando = False
 		self.ultima_carga = time.monotonic()
 		antes = {self.identidad(e) for e in self.elementos}
@@ -630,7 +685,9 @@ class PanelLista(wx.Panel):
 	def quitar(self, elemento: Any) -> None:
 		"""Quita un elemento de la lista (tras borrarlo) sin recargar."""
 		if elemento in self.elementos:
-			self.elementos.remove(elemento)
+			posicion = self.elementos.index(elemento)
+			self.elementos.pop(posicion)
+			self._fin_paginas = [fin - 1 if fin > posicion else fin for fin in self._fin_paginas]
 		if elemento in self.visibles:
 			fila = self.visibles.index(elemento)
 			self.visibles.pop(fila)

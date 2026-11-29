@@ -261,10 +261,11 @@ def paginas(paquetes: list[str], voces_sapi: list[str] | None = None) -> tuple[P
 					"actualización gasta 1 petición de las 5.000 por hora que da GitHub (2 o 3 si se ven columnas con "
 					"datos extra); si nada ha cambiado, GitHub responde «sin cambios» y no la descuenta. Mis issues y "
 					"Mis pull requests usan la búsqueda de GitHub, que permite 30 al minuto. Si ha cargado más páginas "
-					"bajando por la lista, no se actualiza sola para no quitarle lo que lee: pulse F5.")),
+					"bajando por la lista, se vuelven a pedir todas (1 petición por página, hasta 10 páginas; lo que "
+					"haya detrás se queda como estaba).")),
 			Opcion("listas.actualizar_cada_min", N_("Cada cuántos &minutos (1 a 240):"), ENTERO,
 				N_("Cada cuánto se pone al día la sección a la vista y cuánto tienen que tener sus datos para "
-					"actualizarla al volver a ella. Con 5 minutos, una sección gasta como mucho 12 peticiones por hora.")),
+					"actualizarla al volver a ella. Con 5 minutos, una sección gasta como mucho 12 peticiones por hora por cada página cargada.")),
 			Opcion("listas.actualizar_al_volver", N_("Al &volver a una sección, actualizarla si han pasado esos minutos"), BOOL,
 				N_("Al elegir en la lista de secciones una que se cargó hace más de esos minutos, se pone al día sola. "
 					"Solo las secciones marcadas abajo.")),

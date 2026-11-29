@@ -2,6 +2,13 @@
 
 Cada versión tiene su apartado, de la más reciente a la más antigua. Dentro de cada versión, los cambios se agrupan en Novedades, Mejoras y Correcciones, contados con palabras de quien usa la aplicación.
 
+## Versión 1.0.17 - 2026-11-29
+
+### Correcciones
+
+- **Repositorios con estrella y Repositorios vigilados ya se actualizan solos aunque la lista sea larga** (incidencia #16). Si había más de una página cargada (más de cien repositorios, algo habitual en estas dos secciones), la actualización automática y la de al volver a la sección no hacían nada. Ahora se vuelven a pedir todas las páginas que tenía cargadas, hasta 10, sin mover el foco y sin perder lo que estaba leyendo; si nada ha cambiado, GitHub no lo descuenta del límite.
+- Si una actualización automática fallaba, por ejemplo sin conexión, al bajar al final de la lista se volvían a cargar elementos que ya estaban.
+
 ## Versión 1.0.16 - 2026-11-28
 
 ### Novedades

@@ -2,6 +2,13 @@
 
 Each version has its own section, from the newest to the oldest. Within each version, changes are grouped into New, Improvements and Fixes, described from the point of view of the person using the application.
 
+## Version 1.0.17 - 2026-11-29
+
+### Fixes
+
+- **Starred repositories and Watched repositories now refresh automatically even when the list is long** (issue #16). If more than one page was loaded (more than a hundred repositories, which is common in these two sections), the automatic refresh and the refresh when going back to the section did nothing. Now all the pages you had loaded are requested again, up to 10, without moving the focus or losing what you were reading; if nothing has changed, GitHub does not count it against the limit.
+- If an automatic refresh failed, for example with no connection, moving to the end of the list loaded items that were already there again.
+
 ## Version 1.0.16 - 2026-11-28
 
 ### New

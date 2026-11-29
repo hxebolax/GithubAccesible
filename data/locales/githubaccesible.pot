@@ -3,9 +3,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: githubaccesible 1.0.15\n"
+"Project-Id-Version: githubaccesible 1.0.17\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 06:44+0100\n"
+"POT-Creation-Date: 2026-11-29 08:59+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -2709,7 +2709,7 @@ msgstr ""
 msgid "Fallo al arrancar"
 msgstr ""
 
-#: app/services/formato.py:198 app/services/gestor_descargas.py:57 app/services/sonidos.py:49 app/ui/accesibilidad/dialogos.py:255 app/ui/descargas.py:205 app/ui/detalle/acciones.py:399 app/ui/detalle/comun_detalle.py:259 app/ui/detalle/conversacion.py:394 app/ui/dialogo_preferencias.py:433 app/ui/dialogo_texto.py:56 app/ui/git/dialogos.py:221 app/ui/git/dialogos.py:259 app/ui/git/ventana_git.py:461 app/ui/git/ventana_git.py:771 app/ui/git/ventana_git.py:778 app/ui/herramientas/claves.py:189 app/ui/herramientas/claves.py:264 app/ui/repositorio/paneles.py:100 app/ui/vistas/base.py:712 app/ui/vistas/base.py:842
+#: app/services/formato.py:198 app/services/gestor_descargas.py:57 app/services/sonidos.py:49 app/ui/accesibilidad/dialogos.py:255 app/ui/descargas.py:205 app/ui/detalle/acciones.py:399 app/ui/detalle/comun_detalle.py:259 app/ui/detalle/conversacion.py:394 app/ui/dialogo_preferencias.py:433 app/ui/dialogo_texto.py:56 app/ui/git/dialogos.py:221 app/ui/git/dialogos.py:259 app/ui/git/ventana_git.py:461 app/ui/git/ventana_git.py:771 app/ui/git/ventana_git.py:778 app/ui/herramientas/claves.py:189 app/ui/herramientas/claves.py:264 app/ui/repositorio/paneles.py:100 app/ui/vistas/base.py:769 app/ui/vistas/base.py:899
 msgid "Error"
 msgstr ""
 
@@ -3355,7 +3355,7 @@ msgstr ""
 msgid "Discusión"
 msgstr ""
 
-#: app/services/github/api_extra.py:398 app/ui/preferencias.py:345 app/ui/repositorio/ventana.py:58
+#: app/services/github/api_extra.py:398 app/ui/preferencias.py:346 app/ui/repositorio/ventana.py:58
 msgid "Actions"
 msgstr ""
 
@@ -4988,7 +4988,7 @@ msgstr ""
 msgid "B&uscar"
 msgstr ""
 
-#: app/ui/busqueda.py:45 app/ui/busqueda.py:216 app/ui/detalle/usuario.py:285 app/ui/repositorio/ventana.py:153 app/ui/vistas/base.py:677
+#: app/ui/busqueda.py:45 app/ui/busqueda.py:216 app/ui/detalle/usuario.py:285 app/ui/repositorio/ventana.py:153 app/ui/vistas/base.py:734
 msgid "Abrir en el &navegador"
 msgstr ""
 
@@ -5311,7 +5311,7 @@ msgstr ""
 msgid "No se pudo completar"
 msgstr ""
 
-#: app/ui/comunes.py:106 app/ui/vistas/base.py:795
+#: app/ui/comunes.py:106 app/ui/vistas/base.py:852
 msgid "Copiado."
 msgstr ""
 
@@ -5411,7 +5411,7 @@ msgstr ""
 msgid "Carpeta"
 msgstr ""
 
-#: app/ui/descargas.py:222 app/ui/descargas.py:231 app/ui/detalle/releases.py:197 app/ui/preferencias.py:335
+#: app/ui/descargas.py:222 app/ui/descargas.py:231 app/ui/detalle/releases.py:197 app/ui/preferencias.py:336
 msgid "Descargas"
 msgstr ""
 
@@ -6243,7 +6243,7 @@ msgstr ""
 msgid "los registros"
 msgstr ""
 
-#: app/ui/detalle/acciones.py:1147 app/ui/detalle/discusiones.py:279 app/ui/detalle/gist.py:331 app/ui/detalle/issue.py:356 app/ui/detalle/proyectos.py:621 app/ui/detalle/pull_request.py:925 app/ui/detalle/releases.py:423 app/ui/vistas/base.py:801
+#: app/ui/detalle/acciones.py:1147 app/ui/detalle/discusiones.py:279 app/ui/detalle/gist.py:331 app/ui/detalle/issue.py:356 app/ui/detalle/proyectos.py:621 app/ui/detalle/pull_request.py:925 app/ui/detalle/releases.py:423 app/ui/vistas/base.py:858
 msgid "Enlace copiado."
 msgstr ""
 
@@ -6640,11 +6640,11 @@ msgstr ""
 msgid "Contenido del archivo (solo lectura). Control+G va a una línea; Control+F busca; F3 repite la búsqueda; Control+L dice la línea actual."
 msgstr ""
 
-#: app/ui/detalle/archivos.py:345 app/ui/git/ventana_git.py:161 app/ui/repositorio/paneles.py:62 app/ui/vistas/base.py:425
+#: app/ui/detalle/archivos.py:345 app/ui/git/ventana_git.py:161 app/ui/repositorio/paneles.py:62 app/ui/vistas/base.py:434
 msgid "Cargando…"
 msgstr ""
 
-#: app/ui/detalle/archivos.py:352 app/ui/detalle/conversacion.py:832 app/ui/repositorio/paneles.py:144 app/ui/vistas/base.py:495
+#: app/ui/detalle/archivos.py:352 app/ui/detalle/conversacion.py:832 app/ui/repositorio/paneles.py:144 app/ui/vistas/base.py:512
 #, python-brace-format
 msgid "No se pudo cargar: {m}"
 msgstr ""
@@ -7202,7 +7202,7 @@ msgstr ""
 msgid "{n} elementos."
 msgstr ""
 
-#: app/ui/detalle/conversacion.py:608 app/ui/detalle/conversacion.py:891 app/ui/vistas/base.py:704
+#: app/ui/detalle/conversacion.py:608 app/ui/detalle/conversacion.py:891 app/ui/vistas/base.py:761
 msgid "No hay ningún elemento elegido."
 msgstr ""
 
@@ -7416,7 +7416,7 @@ msgstr ""
 msgid "Conversación"
 msgstr ""
 
-#: app/ui/detalle/conversacion.py:1019 app/ui/vistas/base.py:803 app/ui/vistas/base.py:810
+#: app/ui/detalle/conversacion.py:1019 app/ui/vistas/base.py:860 app/ui/vistas/base.py:867
 msgid "Este elemento no tiene enlace."
 msgstr ""
 
@@ -9504,7 +9504,7 @@ msgstr ""
 msgid "Cargando el proyecto…"
 msgstr ""
 
-#: app/ui/detalle/proyectos.py:301 app/ui/vistas/base.py:430
+#: app/ui/detalle/proyectos.py:301 app/ui/vistas/base.py:439
 #, python-brace-format
 msgid "{n} elementos"
 msgstr ""
@@ -9738,7 +9738,7 @@ msgstr ""
 msgid "No hay ningún filtro."
 msgstr ""
 
-#: app/ui/detalle/proyectos.py:599 app/ui/vistas/base.py:786
+#: app/ui/detalle/proyectos.py:599 app/ui/vistas/base.py:843
 msgid "Filtro quitado. "
 msgstr ""
 
@@ -14817,483 +14817,483 @@ msgid "Actuali&zar sola la sección que está a la vista"
 msgstr ""
 
 #: app/ui/preferencias.py:258
-msgid "Cada pocos minutos se vuelve a pedir a GitHub la sección que se ve en la ventana principal, si está marcada en la lista de abajo, y la lista se pone al día sin mover el foco. Solo la sección a la vista y solo con la ventana a la vista: oculta en la bandeja o minimizada no se pide nada. Cada actualización gasta 1 petición de las 5.000 por hora que da GitHub (2 o 3 si se ven columnas con datos extra); si nada ha cambiado, GitHub responde «sin cambios» y no la descuenta. Mis issues y Mis pull requests usan la búsqueda de GitHub, que permite 30 al minuto. Si ha cargado más páginas bajando por la lista, no se actualiza sola para no quitarle lo que lee: pulse F5."
-msgstr ""
-
-#: app/ui/preferencias.py:265
-msgid "Cada cuántos &minutos (1 a 240):"
+msgid "Cada pocos minutos se vuelve a pedir a GitHub la sección que se ve en la ventana principal, si está marcada en la lista de abajo, y la lista se pone al día sin mover el foco. Solo la sección a la vista y solo con la ventana a la vista: oculta en la bandeja o minimizada no se pide nada. Cada actualización gasta 1 petición de las 5.000 por hora que da GitHub (2 o 3 si se ven columnas con datos extra); si nada ha cambiado, GitHub responde «sin cambios» y no la descuenta. Mis issues y Mis pull requests usan la búsqueda de GitHub, que permite 30 al minuto. Si ha cargado más páginas bajando por la lista, se vuelven a pedir todas (1 petición por página, hasta 10 páginas; lo que haya detrás se queda como estaba)."
 msgstr ""
 
 #: app/ui/preferencias.py:266
-msgid "Cada cuánto se pone al día la sección a la vista y cuánto tienen que tener sus datos para actualizarla al volver a ella. Con 5 minutos, una sección gasta como mucho 12 peticiones por hora."
+msgid "Cada cuántos &minutos (1 a 240):"
 msgstr ""
 
-#: app/ui/preferencias.py:268
-msgid "Al &volver a una sección, actualizarla si han pasado esos minutos"
+#: app/ui/preferencias.py:267
+msgid "Cada cuánto se pone al día la sección a la vista y cuánto tienen que tener sus datos para actualizarla al volver a ella. Con 5 minutos, una sección gasta como mucho 12 peticiones por hora por cada página cargada."
 msgstr ""
 
 #: app/ui/preferencias.py:269
+msgid "Al &volver a una sección, actualizarla si han pasado esos minutos"
+msgstr ""
+
+#: app/ui/preferencias.py:270
 msgid "Al elegir en la lista de secciones una que se cargó hace más de esos minutos, se pone al día sola. Solo las secciones marcadas abajo."
 msgstr ""
 
-#: app/ui/preferencias.py:271
+#: app/ui/preferencias.py:272
 msgid "Decir cuántos elementos &nuevos llegan al actualizarse sola"
 msgstr ""
 
-#: app/ui/preferencias.py:272
+#: app/ui/preferencias.py:273
 msgid "Suena y dice, por ejemplo, «3 elementos nuevos en Inicio». Desactivado, la lista cambia en silencio."
 msgstr ""
 
-#: app/ui/preferencias.py:275
+#: app/ui/preferencias.py:276
 msgid "C&omprobar notificaciones nuevas en segundo plano"
 msgstr ""
 
-#: app/ui/preferencias.py:276
+#: app/ui/preferencias.py:277
 msgid "Mira cada cierto tiempo si hay notificaciones nuevas y avisa."
 msgstr ""
 
-#: app/ui/preferencias.py:277
+#: app/ui/preferencias.py:278
 msgid "&Intervalo en segundos (mínimo 30):"
 msgstr ""
 
-#: app/ui/preferencias.py:278
+#: app/ui/preferencias.py:279
 msgid "GitHub puede pedir un intervalo mayor; se respeta siempre el suyo."
 msgstr ""
 
-#: app/ui/preferencias.py:279
+#: app/ui/preferencias.py:280
 msgid "&Solo las de conversaciones en las que participo"
 msgstr ""
 
-#: app/ui/preferencias.py:280
+#: app/ui/preferencias.py:281
 msgid "Ignora las notificaciones de repositorios que solo vigila."
 msgstr ""
 
-#: app/ui/preferencias.py:281
+#: app/ui/preferencias.py:282
 msgid "Anunciar por &voz las notificaciones nuevas"
 msgstr ""
 
-#: app/ui/preferencias.py:281
+#: app/ui/preferencias.py:282
 msgid "Lee el título de las nuevas."
 msgstr ""
 
-#: app/ui/preferencias.py:282
+#: app/ui/preferencias.py:283
 msgid "So&nido al llegar notificaciones nuevas"
 msgstr ""
 
-#: app/ui/preferencias.py:282
+#: app/ui/preferencias.py:283
 msgid "Un sonido distinto si le mencionan o le piden revisión."
 msgstr ""
 
-#: app/ui/preferencias.py:283
+#: app/ui/preferencias.py:284
 msgid "Mostrar también una notificación de &Windows"
 msgstr ""
 
-#: app/ui/preferencias.py:284
+#: app/ui/preferencias.py:285
 msgid "Aviso emergente del sistema, útil con la aplicación en la bandeja."
 msgstr ""
 
-#: app/ui/preferencias.py:285
+#: app/ui/preferencias.py:286
 msgid "&Marcar como leída al abrir una notificación"
 msgstr ""
 
-#: app/ui/preferencias.py:286
+#: app/ui/preferencias.py:287
 msgid "Al pulsar Intro sobre una notificación, se marca como leída en GitHub."
 msgstr ""
 
-#: app/ui/preferencias.py:287
+#: app/ui/preferencias.py:288
 msgid "&Leer los avisos en segundo plano con:"
 msgstr ""
 
-#: app/ui/preferencias.py:288
+#: app/ui/preferencias.py:289
 msgid "Quién dice las notificaciones nuevas y el final de las ejecuciones de Actions vigiladas. El lector de pantalla corta el aviso en cuanto se pulsa una tecla; una voz SAPI 5 propia lo dice entero aunque siga escribiendo (puede sonar a la vez que el lector). Lo que se pide con el teclado sigue diciéndolo el lector."
 msgstr ""
 
-#: app/ui/preferencias.py:291
+#: app/ui/preferencias.py:292
 msgid "El lector de pantalla"
 msgstr ""
 
-#: app/ui/preferencias.py:291
+#: app/ui/preferencias.py:292
 msgid "Una voz SAPI 5 propia (no se corta al pulsar teclas)"
 msgstr ""
 
-#: app/ui/preferencias.py:292
+#: app/ui/preferencias.py:293
 msgid "Vo&z SAPI 5:"
 msgstr ""
 
-#: app/ui/preferencias.py:293
+#: app/ui/preferencias.py:294
 msgid "Voz de Windows que dice los avisos cuando se elige la voz SAPI 5."
 msgstr ""
 
-#: app/ui/preferencias.py:295
+#: app/ui/preferencias.py:296
 msgid "La predeterminada de Windows"
 msgstr ""
 
-#: app/ui/preferencias.py:296
+#: app/ui/preferencias.py:297
 msgid "Velocida&d de la voz SAPI 5 (-10 a 10):"
 msgstr ""
 
-#: app/ui/preferencias.py:297
+#: app/ui/preferencias.py:298
 msgid "0 es la velocidad normal; los negativos, más despacio, y los positivos, más deprisa."
 msgstr ""
 
-#: app/ui/preferencias.py:298
+#: app/ui/preferencias.py:299
 msgid "Vol&umen de la voz SAPI 5 (0 a 100):"
 msgstr ""
 
-#: app/ui/preferencias.py:299
+#: app/ui/preferencias.py:300
 msgid "Volumen de la voz SAPI 5, independiente del lector de pantalla."
 msgstr ""
 
-#: app/ui/preferencias.py:302
+#: app/ui/preferencias.py:303
 msgid "Activar las horas de &silencio"
 msgstr ""
 
-#: app/ui/preferencias.py:303
+#: app/ui/preferencias.py:304
 msgid "Entre las dos horas de abajo, las notificaciones nuevas no suenan, no se dicen y no muestran la notificación de Windows. Útil de noche con el ordenador encendido. Se siguen comprobando: el número de sin leer de la sección Notificaciones y del icono de la bandeja sigue al día."
 msgstr ""
 
-#: app/ui/preferencias.py:306
+#: app/ui/preferencias.py:307
 msgid "&Desde las (HH:MM):"
 msgstr ""
 
-#: app/ui/preferencias.py:307
+#: app/ui/preferencias.py:308
 msgid "Hora en que empieza el silencio, de 0:00 a 23:59; por ejemplo 23:00 o 22:30. También vale escribir solo la hora, como 23. Si es mayor que la de terminar, el silencio cruza la medianoche."
 msgstr ""
 
-#: app/ui/preferencias.py:309
+#: app/ui/preferencias.py:310
 msgid "&Hasta las (HH:MM):"
 msgstr ""
 
-#: app/ui/preferencias.py:310
+#: app/ui/preferencias.py:311
 msgid "Hora en que termina el silencio (a esa hora ya se avisa); por ejemplo 7:00 o 8:30. Si es la misma que la de empezar, no se silencia nada."
 msgstr ""
 
-#: app/ui/preferencias.py:312
+#: app/ui/preferencias.py:313
 msgid "Silenciar también los avisos de Actions y de las d&escargas"
 msgstr ""
 
-#: app/ui/preferencias.py:313
+#: app/ui/preferencias.py:314
 msgid "Durante las horas de silencio tampoco suena ni se dice el final de las ejecuciones de Actions vigiladas ni el de las descargas."
 msgstr ""
 
-#: app/ui/preferencias.py:315
+#: app/ui/preferencias.py:316
 msgid "Al terminar, decir un resu&men de lo silenciado"
 msgstr ""
 
-#: app/ui/preferencias.py:316
+#: app/ui/preferencias.py:317
 msgid "Cuando terminan las horas de silencio, dice cuántas notificaciones llegaron y cuántos avisos se callaron, y las notificaciones sin leer. Si no se calló nada, no dice nada."
 msgstr ""
 
-#: app/ui/preferencias.py:319
+#: app/ui/preferencias.py:320
 msgid "Teclas globales"
 msgstr ""
 
-#: app/ui/preferencias.py:320
+#: app/ui/preferencias.py:321
 msgid "Acti&var las teclas globales"
 msgstr ""
 
-#: app/ui/preferencias.py:321
+#: app/ui/preferencias.py:322
 msgid "Combinaciones que funcionan desde cualquier programa, aunque la aplicación esté en la bandeja."
 msgstr ""
 
-#: app/ui/preferencias.py:322
+#: app/ui/preferencias.py:323
 msgid "Pulse aquí la combinación que quiera: Control, Alt o Windows (y si quiere Mayúsculas) con una letra, un número o de F1 a F24. Retroceso o Suprimir la quitan. Windows no deja usar una combinación que ya tenga otro programa: si pasa, la aplicación lo dice al aplicar."
 msgstr ""
 
-#: app/ui/preferencias.py:327
+#: app/ui/preferencias.py:328
 msgid "&Mostrar u ocultar la aplicación:"
 msgstr ""
 
-#: app/ui/preferencias.py:328
+#: app/ui/preferencias.py:329
 msgid "Decir las &notificaciones sin leer:"
 msgstr ""
 
-#: app/ui/preferencias.py:329
+#: app/ui/preferencias.py:330
 msgid "Abrir la sección Notificacione&s:"
 msgstr ""
 
-#: app/ui/preferencias.py:330
+#: app/ui/preferencias.py:331
 msgid "&Buscar en GitHub:"
 msgstr ""
 
-#: app/ui/preferencias.py:331
+#: app/ui/preferencias.py:332
 msgid "Comprobar a&hora si hay notificaciones nuevas:"
 msgstr ""
 
-#: app/ui/preferencias.py:332
+#: app/ui/preferencias.py:333
 msgid "Abrir el gestor de &descargas:"
 msgstr ""
 
-#: app/ui/preferencias.py:336
+#: app/ui/preferencias.py:337
 msgid "&Descargas a la vez (1 a 10):"
 msgstr ""
 
-#: app/ui/preferencias.py:337
+#: app/ui/preferencias.py:338
 msgid "Cuántas descargas se bajan al mismo tiempo; las demás esperan en cola y empiezan solas al terminar otra."
 msgstr ""
 
-#: app/ui/preferencias.py:338
+#: app/ui/preferencias.py:339
 msgid "Al abrir la aplicación, &seguir con las descargas que quedaron a medias"
 msgstr ""
 
-#: app/ui/preferencias.py:339
+#: app/ui/preferencias.py:340
 msgid "Si se cierra la aplicación con descargas en curso, se pausan conservando lo bajado. Activado, siguen solas al volver a abrirla; desactivado, quedan en pausa en «Descargas»."
 msgstr ""
 
-#: app/ui/preferencias.py:341
+#: app/ui/preferencias.py:342
 msgid "Abrir la ventana «Descargas» al &empezar una descarga"
 msgstr ""
 
-#: app/ui/preferencias.py:342
+#: app/ui/preferencias.py:343
 msgid "Desactivado, la descarga empieza en segundo plano y se avisa al terminar; la ventana se abre con Control+Mayúsculas+D."
 msgstr ""
 
-#: app/ui/preferencias.py:346
+#: app/ui/preferencias.py:347
 msgid "&Intervalo para vigilar ejecuciones (segundos, mínimo 15):"
 msgstr ""
 
-#: app/ui/preferencias.py:347
+#: app/ui/preferencias.py:348
 msgid "Cada cuánto se pregunta a GitHub por las ejecuciones que vigila. GitHub limita las peticiones por hora."
 msgstr ""
 
-#: app/ui/preferencias.py:348
+#: app/ui/preferencias.py:349
 msgid "Tras en&viar cambios con git, avisar del resultado de sus ejecuciones"
 msgstr ""
 
-#: app/ui/preferencias.py:349
+#: app/ui/preferencias.py:350
 msgid "Después de un push a GitHub desde la ventana de git, vigila las ejecuciones de Actions que lance ese commit y dice si han ido bien o mal. Si el repositorio no tiene Actions, no dice nada."
 msgstr ""
 
-#: app/ui/preferencias.py:351
+#: app/ui/preferencias.py:352
 msgid "Avisar de las ejecuciones vigiladas que &terminan:"
 msgstr ""
 
-#: app/ui/preferencias.py:352
+#: app/ui/preferencias.py:353
 msgid "Vale para todo lo vigilado: «Avisarme cuando termine», «Avisar al terminar cada ejecución de Actions» de un repositorio y lo que lanza un push. Si elige solo las que fallan, de las que van bien no se dice nada."
 msgstr ""
 
-#: app/ui/preferencias.py:354
+#: app/ui/preferencias.py:355
 msgid "Todas, vayan bien o mal"
 msgstr ""
 
-#: app/ui/preferencias.py:354
+#: app/ui/preferencias.py:355
 msgid "Solo las que fallan, se cancelan o no terminan bien"
 msgstr ""
 
-#: app/ui/preferencias.py:355
+#: app/ui/preferencias.py:356
 msgid "Solo las que van bien"
 msgstr ""
 
-#: app/ui/preferencias.py:356
+#: app/ui/preferencias.py:357
 msgid "&Sonido al terminar una ejecución vigilada"
 msgstr ""
 
-#: app/ui/preferencias.py:357
+#: app/ui/preferencias.py:358
 msgid "Un sonido de éxito o de fallo según el resultado. Cada sonido se puede quitar también en Preferencias, Sonidos."
 msgstr ""
 
-#: app/ui/preferencias.py:358
+#: app/ui/preferencias.py:359
 msgid "Decir por vo&z el resultado de una ejecución vigilada"
 msgstr ""
 
-#: app/ui/preferencias.py:359
+#: app/ui/preferencias.py:360
 msgid "Dice el repositorio, el flujo, la rama y el resultado. Lo dice el lector o la voz SAPI 5, según Preferencias, Notificaciones, «Leer los avisos en segundo plano con»."
 msgstr ""
 
-#: app/ui/preferencias.py:361
+#: app/ui/preferencias.py:362
 msgid "Notificación de &Windows al terminar una ejecución vigilada"
 msgstr ""
 
-#: app/ui/preferencias.py:362
+#: app/ui/preferencias.py:363
 msgid "Además del sonido y el aviso por voz, si están activados, muestra un aviso del sistema."
 msgstr ""
 
-#: app/ui/preferencias.py:363
+#: app/ui/preferencias.py:364
 msgid "&Mostrar la hora en cada línea de los registros"
 msgstr ""
 
-#: app/ui/preferencias.py:364
+#: app/ui/preferencias.py:365
 msgid "En la ventana de una ejecución, pone al principio de cada línea del registro la hora en que se escribió."
 msgstr ""
 
-#: app/ui/preferencias.py:366
+#: app/ui/preferencias.py:367
 msgid "Git"
 msgstr ""
 
-#: app/ui/preferencias.py:367
+#: app/ui/preferencias.py:368
 msgid "Ruta de &git.exe (vacío: detectar):"
 msgstr ""
 
-#: app/ui/preferencias.py:368
+#: app/ui/preferencias.py:369
 msgid "Normalmente se encuentra solo. Indíquela si instaló Git en un sitio poco habitual."
 msgstr ""
 
-#: app/ui/preferencias.py:369
+#: app/ui/preferencias.py:370
 msgid "Usar el &token de la cuenta para clonar, traer y enviar por HTTPS"
 msgstr ""
 
-#: app/ui/preferencias.py:370
+#: app/ui/preferencias.py:371
 msgid "El token se pasa a git solo durante la operación, sin guardarlo en disco. Desactívelo para usar sus propias credenciales de Git."
 msgstr ""
 
-#: app/ui/preferencias.py:371
+#: app/ui/preferencias.py:372
 msgid "Carpeta para c&lonar repositorios:"
 msgstr ""
 
-#: app/ui/preferencias.py:372
+#: app/ui/preferencias.py:373
 msgid "Carpeta donde se proponen los clones nuevos."
 msgstr ""
 
-#: app/ui/preferencias.py:373
+#: app/ui/preferencias.py:374
 msgid "Al traer cambios (pull), r&eorganizar en lugar de fusionar"
 msgstr ""
 
-#: app/ui/preferencias.py:374
+#: app/ui/preferencias.py:375
 msgid "Equivale a git pull --rebase."
 msgstr ""
 
-#: app/ui/preferencias.py:375
+#: app/ui/preferencias.py:376
 msgid "&Firmar los commits"
 msgstr ""
 
-#: app/ui/preferencias.py:375
+#: app/ui/preferencias.py:376
 msgid "Equivale a git commit -S. Requiere tener configurada una clave GPG o SSH de firma."
 msgstr ""
 
-#: app/ui/preferencias.py:377
+#: app/ui/preferencias.py:378
 msgid "Editor"
 msgstr ""
 
-#: app/ui/preferencias.py:378
+#: app/ui/preferencias.py:379
 msgid "Confirmar antes de &descartar un texto escrito"
 msgstr ""
 
-#: app/ui/preferencias.py:379
+#: app/ui/preferencias.py:380
 msgid "Al cerrar el editor con texto sin enviar, pregunta antes de perderlo."
 msgstr ""
 
-#: app/ui/preferencias.py:380
+#: app/ui/preferencias.py:381
 msgid "&Firma que se añade al final de los comentarios:"
 msgstr ""
 
-#: app/ui/preferencias.py:381
+#: app/ui/preferencias.py:382
 msgid "Opcional. Se añade al final de cada comentario nuevo."
 msgstr ""
 
-#: app/ui/preferencias.py:382
+#: app/ui/preferencias.py:383
 msgid "El &tabulador escribe una tabulación en el texto Markdown"
 msgstr ""
 
-#: app/ui/preferencias.py:383
+#: app/ui/preferencias.py:384
 msgid "Desactivada (de fábrica), Tabulador y Mayúsculas+Tabulador pasan al control siguiente o al anterior, como en el resto de Windows. Activada, Tabulador escribe una tabulación y Control+Tabulador pasa de control. Se aplica a los editores que se abran después."
 msgstr ""
 
-#: app/ui/preferencias.py:387
+#: app/ui/preferencias.py:388
 msgid "Red y registro"
 msgstr ""
 
-#: app/ui/preferencias.py:388
+#: app/ui/preferencias.py:389
 msgid "Pro&xy («sistema», «ninguno» o una dirección):"
 msgstr ""
 
-#: app/ui/preferencias.py:389
+#: app/ui/preferencias.py:390
 msgid "«sistema» usa la configuración de Windows; «ninguno» conecta directamente; o escriba http://servidor:puerto."
 msgstr ""
 
-#: app/ui/preferencias.py:390
+#: app/ui/preferencias.py:391
 msgid "&Tiempo máximo de espera (segundos):"
 msgstr ""
 
-#: app/ui/preferencias.py:390
+#: app/ui/preferencias.py:391
 msgid "Tiempo de espera de las peticiones a GitHub."
 msgstr ""
 
-#: app/ui/preferencias.py:391
+#: app/ui/preferencias.py:392
 msgid "&Nivel del registro de errores:"
 msgstr ""
 
-#: app/ui/preferencias.py:392
+#: app/ui/preferencias.py:393
 msgid "DEBUG guarda mucho detalle para diagnosticar problemas."
 msgstr ""
 
-#: app/ui/preferencias.py:393
+#: app/ui/preferencias.py:394
 msgid "Normal"
 msgstr ""
 
-#: app/ui/preferencias.py:393
+#: app/ui/preferencias.py:394
 msgid "Detallado (depuración)"
 msgstr ""
 
-#: app/ui/preferencias.py:393
+#: app/ui/preferencias.py:394
 msgid "Solo avisos"
 msgstr ""
 
-#: app/ui/preferencias.py:393
+#: app/ui/preferencias.py:394
 msgid "Solo errores"
 msgstr ""
 
-#: app/ui/preferencias.py:444
+#: app/ui/preferencias.py:445
 msgid "Pro&bar la voz SAPI 5"
 msgstr ""
 
-#: app/ui/preferencias.py:445
+#: app/ui/preferencias.py:446
 msgid "Dice una frase de ejemplo con la voz, la velocidad y el volumen elegidos, sin guardarlos."
 msgstr ""
 
-#: app/ui/preferencias.py:454
+#: app/ui/preferencias.py:455
 msgid "&Secciones que se actualizan solas (marcadas = sí):"
 msgstr ""
 
-#: app/ui/preferencias.py:455
+#: app/ui/preferencias.py:456
 msgid "Secciones que se actualizan solas"
 msgstr ""
 
-#: app/ui/preferencias.py:457
+#: app/ui/preferencias.py:458
 msgid "Las secciones de la ventana principal que se ponen al día solas cuando están a la vista, y al volver a ellas. Notificaciones no está porque ya se comprueba sola (Preferencias, Notificaciones), ni Búsqueda."
 msgstr ""
 
-#: app/ui/preferencias.py:467
+#: app/ui/preferencias.py:468
 msgid "Pro&bar el motor elegido"
 msgstr ""
 
-#: app/ui/preferencias.py:468
+#: app/ui/preferencias.py:469
 msgid "Traduce una frase de ejemplo con el motor y las claves que hay escritos ahora, sin guardarlos, y dice si funciona."
 msgstr ""
 
-#: app/ui/preferencias.py:476
+#: app/ui/preferencias.py:477
 msgid "&Eventos con sonido (marcados = suenan):"
 msgstr ""
 
-#: app/ui/preferencias.py:477
+#: app/ui/preferencias.py:478
 msgid "Eventos con sonido"
 msgstr ""
 
-#: app/ui/preferencias.py:484
+#: app/ui/preferencias.py:485
 msgid "Pro&bar el sonido elegido"
 msgstr ""
 
-#: app/ui/preferencias.py:485
+#: app/ui/preferencias.py:486
 msgid "Reproduce el sonido del evento elegido en la lista, aunque esté desmarcado."
 msgstr ""
 
-#: app/ui/preferencias.py:498
+#: app/ui/preferencias.py:499
 msgid "Notificación nueva de ana/proyecto: así sonarán los avisos."
 msgstr ""
 
-#: app/ui/preferencias.py:501
+#: app/ui/preferencias.py:502
 msgid "La voz SAPI 5 no está disponible en este equipo."
 msgstr ""
 
-#: app/ui/preferencias.py:529
+#: app/ui/preferencias.py:530
 msgid "Gracias por el aviso: lo reviso mañana y le cuento."
 msgstr ""
 
-#: app/ui/preferencias.py:532
+#: app/ui/preferencias.py:533
 #, python-brace-format
 msgid "Probando {m}…"
 msgstr ""
 
-#: app/ui/preferencias.py:538
+#: app/ui/preferencias.py:539
 #, python-brace-format
 msgid ""
 "{m} funciona. «{t}» se traduce como:\n"
@@ -15301,133 +15301,133 @@ msgid ""
 "{r}"
 msgstr ""
 
-#: app/ui/preferencias.py:539 app/ui/preferencias.py:546
+#: app/ui/preferencias.py:540 app/ui/preferencias.py:547
 msgid "Prueba del traductor"
 msgstr ""
 
-#: app/ui/preferencias.py:546
+#: app/ui/preferencias.py:547
 #, python-brace-format
 msgid "{m} no ha funcionado: {e}"
 msgstr ""
 
-#: app/ui/preferencias.py:563
+#: app/ui/preferencias.py:564
 msgid "Elija una lista y marque las columnas que quiere ver. El orden de arriba abajo es el orden de las columnas (el lector lee la fila en ese orden)."
 msgstr ""
 
-#: app/ui/preferencias.py:568
+#: app/ui/preferencias.py:569
 msgid "&Lista:"
 msgstr ""
 
-#: app/ui/preferencias.py:570
+#: app/ui/preferencias.py:571
 msgid "Lista de la aplicación cuyas columnas quiere configurar."
 msgstr ""
 
-#: app/ui/preferencias.py:573
+#: app/ui/preferencias.py:574
 msgid "Columnas &visibles y su orden:"
 msgstr ""
 
-#: app/ui/preferencias.py:574
+#: app/ui/preferencias.py:575
 msgid "Columnas visibles y su orden"
 msgstr ""
 
-#: app/ui/preferencias.py:579 app/ui/preferencias.py:673
+#: app/ui/preferencias.py:580 app/ui/preferencias.py:674
 msgid "S&ubir"
 msgstr ""
 
-#: app/ui/preferencias.py:579
+#: app/ui/preferencias.py:580
 msgid "Sube la columna elegida un puesto."
 msgstr ""
 
-#: app/ui/preferencias.py:580 app/ui/preferencias.py:674
+#: app/ui/preferencias.py:581 app/ui/preferencias.py:675
 msgid "Ba&jar"
 msgstr ""
 
-#: app/ui/preferencias.py:580
+#: app/ui/preferencias.py:581
 msgid "Baja la columna elegida un puesto."
 msgstr ""
 
-#: app/ui/preferencias.py:581
+#: app/ui/preferencias.py:582
 msgid "&Original de esta lista"
 msgstr ""
 
-#: app/ui/preferencias.py:581
+#: app/ui/preferencias.py:582
 msgid "Vuelve a las columnas de fábrica de esta lista."
 msgstr ""
 
-#: app/ui/preferencias.py:623 app/ui/preferencias.py:729
+#: app/ui/preferencias.py:624 app/ui/preferencias.py:730
 msgid "No se puede mover más."
 msgstr ""
 
-#: app/ui/preferencias.py:630 app/ui/preferencias.py:734
+#: app/ui/preferencias.py:631 app/ui/preferencias.py:735
 #, python-brace-format
 msgid "{c}, posición {p}"
 msgstr ""
 
-#: app/ui/preferencias.py:635
+#: app/ui/preferencias.py:636
 msgid "Columnas de fábrica."
 msgstr ""
 
-#: app/ui/preferencias.py:639
+#: app/ui/preferencias.py:640
 msgid "Ventana principal"
 msgstr ""
 
-#: app/ui/preferencias.py:639
+#: app/ui/preferencias.py:640
 msgid "Ventana de un repositorio"
 msgstr ""
 
-#: app/ui/preferencias.py:656
+#: app/ui/preferencias.py:657
 msgid "Elija una ventana y marque las secciones que quiere ver. El orden de arriba abajo es el de la lista de secciones; Alt+1 a Alt+9 siguen ese orden. «Resultados de la búsqueda» y «Resumen» no se pueden ocultar."
 msgstr ""
 
-#: app/ui/preferencias.py:661
+#: app/ui/preferencias.py:662
 msgid "&Ventana:"
 msgstr ""
 
-#: app/ui/preferencias.py:663
+#: app/ui/preferencias.py:664
 msgid "Ventana cuyas secciones quiere ordenar u ocultar. La del repositorio se aplica a las ventanas de repositorio que se abran a partir de ahora."
 msgstr ""
 
-#: app/ui/preferencias.py:667
+#: app/ui/preferencias.py:668
 msgid "&Secciones visibles y su orden:"
 msgstr ""
 
-#: app/ui/preferencias.py:668
+#: app/ui/preferencias.py:669
 msgid "Secciones visibles y su orden"
 msgstr ""
 
-#: app/ui/preferencias.py:673
+#: app/ui/preferencias.py:674
 msgid "Sube la sección elegida un puesto."
 msgstr ""
 
-#: app/ui/preferencias.py:674
+#: app/ui/preferencias.py:675
 msgid "Baja la sección elegida un puesto."
 msgstr ""
 
-#: app/ui/preferencias.py:675
+#: app/ui/preferencias.py:676
 msgid "&Orden de fábrica"
 msgstr ""
 
-#: app/ui/preferencias.py:675
+#: app/ui/preferencias.py:676
 msgid "Muestra todas las secciones de esta ventana en su orden original."
 msgstr ""
 
-#: app/ui/preferencias.py:716
+#: app/ui/preferencias.py:717
 msgid "Esta sección no se puede ocultar."
 msgstr ""
 
-#: app/ui/preferencias.py:740
+#: app/ui/preferencias.py:741
 msgid "Secciones de fábrica."
 msgstr ""
 
-#: app/ui/preferencias.py:777
+#: app/ui/preferencias.py:778
 msgid "Esa combinación ya la tiene otra tecla global. Elija otra o quítela con Retroceso."
 msgstr ""
 
-#: app/ui/preferencias.py:837
+#: app/ui/preferencias.py:838
 msgid "El idioma nuevo se aplicará al reiniciar la aplicación. ¿Quiere reiniciarla ahora?"
 msgstr ""
 
-#: app/ui/preferencias.py:838
+#: app/ui/preferencias.py:839
 msgid "Cambiar el idioma"
 msgstr ""
 
@@ -16299,7 +16299,7 @@ msgstr ""
 msgid "Texto de solo lectura: recórralo con las flechas. Aplicaciones abre las acciones."
 msgstr ""
 
-#: app/ui/repositorio/paneles.py:81 app/ui/repositorio/paneles.py:446 app/ui/vistas/base.py:663
+#: app/ui/repositorio/paneles.py:81 app/ui/repositorio/paneles.py:446 app/ui/vistas/base.py:720
 msgid "&Actualizar"
 msgstr ""
 
@@ -16311,7 +16311,7 @@ msgstr ""
 msgid "Texto copiado."
 msgstr ""
 
-#: app/ui/repositorio/paneles.py:145 app/ui/vistas/base.py:497
+#: app/ui/repositorio/paneles.py:145 app/ui/vistas/base.py:514
 #, python-brace-format
 msgid "Error al cargar {t}: {m}"
 msgstr ""
@@ -20341,185 +20341,185 @@ msgstr ""
 msgid "Novedades de la versión {version}"
 msgstr ""
 
-#: app/ui/vistas/base.py:162
+#: app/ui/vistas/base.py:168
 #, python-brace-format
 msgid "&Lista de {t}"
 msgstr ""
 
-#: app/ui/vistas/base.py:240
+#: app/ui/vistas/base.py:249
 #, python-brace-format
 msgid "{titulo}. Intro abre; Aplicaciones o Mayúsculas+F10 muestra las acciones; F5 actualiza; Control+F filtra; Control+C copia la fila; Control+Mayúsculas+C copia el enlace; Control+B abre en el navegador; Control+I muestra todos los detalles. Izquierda y derecha leen las columnas; Control+J ordena por la columna que se está leyendo y Control+Mayúsculas+J elige el orden."
 msgstr ""
 
-#: app/ui/vistas/base.py:354
+#: app/ui/vistas/base.py:363
 msgid "Orden original, el que da GitHub."
 msgstr ""
 
-#: app/ui/vistas/base.py:356
+#: app/ui/vistas/base.py:365
 #, python-brace-format
 msgid "Ordenada por {c}, descendente."
 msgstr ""
 
-#: app/ui/vistas/base.py:357
+#: app/ui/vistas/base.py:366
 #, python-brace-format
 msgid "Ordenada por {c}, ascendente."
 msgstr ""
 
-#: app/ui/vistas/base.py:389
+#: app/ui/vistas/base.py:398
 msgid "Orden original, el que da GitHub"
 msgstr ""
 
-#: app/ui/vistas/base.py:393
+#: app/ui/vistas/base.py:402
 #, python-brace-format
 msgid "{c}, descendente"
 msgstr ""
 
-#: app/ui/vistas/base.py:393
+#: app/ui/vistas/base.py:402
 #, python-brace-format
 msgid "{c}, ascendente"
 msgstr ""
 
-#: app/ui/vistas/base.py:396
+#: app/ui/vistas/base.py:405
 msgid "Ordenar la lista"
 msgstr ""
 
-#: app/ui/vistas/base.py:396
+#: app/ui/vistas/base.py:405
 msgctxt "lista"
 msgid "&Ordenar por:"
 msgstr ""
 
-#: app/ui/vistas/base.py:397
+#: app/ui/vistas/base.py:406
 msgid "Ordena los elementos ya cargados. Si hay más páginas, cárguelas antes con Control+M para ordenarlo todo. Las fechas, los números y los tamaños se ordenan por su valor."
 msgstr ""
 
-#: app/ui/vistas/base.py:428
+#: app/ui/vistas/base.py:437
 #, python-brace-format
 msgid "{n} de {t} elementos con el filtro «{f}»"
 msgstr ""
 
-#: app/ui/vistas/base.py:433
+#: app/ui/vistas/base.py:442
 #, python-brace-format
 msgid "ordenada por {c}, descendente"
 msgstr ""
 
-#: app/ui/vistas/base.py:433
+#: app/ui/vistas/base.py:442
 #, python-brace-format
 msgid "ordenada por {c}, ascendente"
 msgstr ""
 
-#: app/ui/vistas/base.py:436
+#: app/ui/vistas/base.py:445
 #, python-brace-format
 msgid "de {t} en total"
 msgstr ""
 
-#: app/ui/vistas/base.py:438
+#: app/ui/vistas/base.py:447
 msgid "hay más: se cargan al llegar al final o con Control+M"
 msgstr ""
 
-#: app/ui/vistas/base.py:460
+#: app/ui/vistas/base.py:473
 msgid "Necesita iniciar sesión para ver esta sección. Use Archivo, Iniciar sesión (Control+Mayúsculas+L)."
 msgstr ""
 
-#: app/ui/vistas/base.py:546
+#: app/ui/vistas/base.py:565
 msgid "No hay elementos."
 msgstr ""
 
-#: app/ui/vistas/base.py:555
+#: app/ui/vistas/base.py:574
 #, python-brace-format
 msgid "{n} elementos más cargados."
 msgstr ""
 
-#: app/ui/vistas/base.py:617
+#: app/ui/vistas/base.py:672
 #, python-brace-format
 msgid "{n} elemento nuevo en {t}."
 msgid_plural "{n} elementos nuevos en {t}."
 msgstr[0] ""
 msgstr[1] ""
 
-#: app/ui/vistas/base.py:624
+#: app/ui/vistas/base.py:679
 msgid "No hay más elementos."
 msgstr ""
 
-#: app/ui/vistas/base.py:664
+#: app/ui/vistas/base.py:721
 msgid "Cargar &más"
 msgstr ""
 
-#: app/ui/vistas/base.py:666
+#: app/ui/vistas/base.py:723
 msgid "&Filtrar la lista…"
 msgstr ""
 
-#: app/ui/vistas/base.py:667
+#: app/ui/vistas/base.py:724
 msgid "&Quitar el filtro"
 msgstr ""
 
-#: app/ui/vistas/base.py:669
+#: app/ui/vistas/base.py:726
 msgid "C&opiar la fila"
 msgstr ""
 
-#: app/ui/vistas/base.py:672
+#: app/ui/vistas/base.py:729
 msgid "Ordenar por columna &y sentido…"
 msgstr ""
 
-#: app/ui/vistas/base.py:676
+#: app/ui/vistas/base.py:733
 msgid "Copiar el &enlace"
 msgstr ""
 
-#: app/ui/vistas/base.py:679
+#: app/ui/vistas/base.py:736
 msgid "&Detalles completos…"
 msgstr ""
 
-#: app/ui/vistas/base.py:761
+#: app/ui/vistas/base.py:818
 #, python-brace-format
 msgid "«{a}» actúa sobre un elemento: entre en la lista con Tabulador o Intro y elíjalo."
 msgstr ""
 
-#: app/ui/vistas/base.py:773
+#: app/ui/vistas/base.py:830
 msgid "&Texto que deben contener los elementos:"
 msgstr ""
 
-#: app/ui/vistas/base.py:773
+#: app/ui/vistas/base.py:830
 msgid "Filtrar la lista"
 msgstr ""
 
-#: app/ui/vistas/base.py:822
+#: app/ui/vistas/base.py:879
 msgid "Detalles"
 msgstr ""
 
-#: app/ui/vistas/base.py:822
+#: app/ui/vistas/base.py:879
 msgid "&Detalles:"
 msgstr ""
 
-#: app/ui/vistas/base.py:905
+#: app/ui/vistas/base.py:962
 msgctxt "tecla"
 msgid "Supr"
 msgstr ""
 
-#: app/ui/vistas/base.py:905
+#: app/ui/vistas/base.py:962
 msgctxt "tecla"
 msgid "Intro"
 msgstr ""
 
-#: app/ui/vistas/base.py:906
+#: app/ui/vistas/base.py:963
 msgctxt "tecla"
 msgid "Retroceso"
 msgstr ""
 
-#: app/ui/vistas/base.py:906
+#: app/ui/vistas/base.py:963
 msgctxt "tecla"
 msgid "Espacio"
 msgstr ""
 
-#: app/ui/vistas/base.py:907
+#: app/ui/vistas/base.py:964
 msgctxt "tecla"
 msgid "Inicio"
 msgstr ""
 
-#: app/ui/vistas/base.py:907
+#: app/ui/vistas/base.py:964
 msgctxt "tecla"
 msgid "Fin"
 msgstr ""
 
-#: app/ui/vistas/base.py:907
+#: app/ui/vistas/base.py:964
 msgctxt "tecla"
 msgid "Mayús"
 msgstr ""
